@@ -118,5 +118,5 @@
 { "name": "samp.exe", "type": "Launcher" }
 
 # Xash3D FWGS https://github.com/FWGS/xash3d-fwgs
-{ "name": "xash", "type": "Launcher" }
-{ "name": "xash3d", "type": "Launcher" }
+{ "name": "xash", "type": "Game" }
+{ "name": "xash3d", "type": "IN_DIFF" }
