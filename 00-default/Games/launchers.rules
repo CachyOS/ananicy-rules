@@ -115,7 +115,7 @@
 
 # San Andreas Multiplayer, a community modification to play Grand Theft Auto: San Andreas online
 # https://sa-mp.mp/ (community-run; official website was shutdown)
-{ "name": "samp.exe", "type": "Launcher" }
+{ "name": "samp.exe", "type": "IN_DIFF" }
 
 # Xash3D FWGS https://github.com/FWGS/xash3d-fwgs
 { "name": "xash", "type": "Game" }
