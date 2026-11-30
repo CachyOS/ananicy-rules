@@ -67,6 +67,9 @@
 # Fjord Launcher https://github.com/unmojang/FjordLauncher
 { "name": "fjordlauncher", "type": "Game" }
 
+# BedrockOnLinux AppImage https://github.com/Wyze3306/BedrockOnLinux
+{ "name": "BedrockOnLinux", "type": "Launcher" }
+
 # Bottles https://github.com/bottlesdevs/bottles
 { "name": "bottles", "type": "Launcher" }
 
@@ -112,4 +115,8 @@
 
 # San Andreas Multiplayer, a community modification to play Grand Theft Auto: San Andreas online
 # https://sa-mp.mp/ (community-run; official website was shutdown)
-{ "name": "samp.exe", "type": "Launcher" }
+{ "name": "samp.exe", "type": "IN_DIFF" }
+
+# Xash3D FWGS https://github.com/FWGS/xash3d-fwgs
+{ "name": "xash", "type": "Game" }
+{ "name": "xash3d", "type": "IN_DIFF" }
