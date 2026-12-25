@@ -113,3 +113,6 @@
 # San Andreas Multiplayer, a community modification to play Grand Theft Auto: San Andreas online
 # https://sa-mp.mp/ (community-run; official website was shutdown)
 { "name": "samp.exe", "type": "Launcher" }
+
+# Wheel Wizard, a launcher for Retro Rewind https://github.com/TeamWheelWizard/WheelWizard
+{ "name": "WheelWizard", "type": "Launcher" }
