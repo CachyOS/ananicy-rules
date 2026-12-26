@@ -48,7 +48,8 @@ def validate_with_schema(schema_file, glob):
             schema['required'] = ["name"]
             schema["properties"]["name"] = {
                 "type": "string",
-                "description": "Name of the process"
+                "description": "Name of the process",
+                "pattern": r"^\S(.*\S)?$"
             }
         validator = fastjsonschema.compile(schema)
         files = list(Path('.').rglob(glob))
