@@ -1107,6 +1107,12 @@
 # FORTIFY https://store.steampowered.com/app/505040/FORTIFY/
 { "name": "Fortify.exe", "type": "Game" }
 
+# Fortnite https://store.epicgames.com/p/fortnite
+{ "name": "FortniteClient-Win64-Shipping.exe", "type": "Game" }
+{ "name": "FortniteClient-Win64-Shipping_EAC_EOS.exe", "type": "Game" }
+{ "name": "FortniteLauncher.exe", "type": "BG_CPUIO" }
+{ "name": "FortniteBootstrapper.exe", "type": "BG_CPUIO" }
+
 # FortressCraft Evolved! https://store.steampowered.com/app/254200/FortressCraft_Evolved/
 { "name": "FC_64.exe", "type": "Game" }
 { "name": "fortresscraft.exe", "type": "Game" }

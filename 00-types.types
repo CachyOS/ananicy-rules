@@ -44,3 +44,10 @@
 # Type: Adj OOM Score
 { "type": "OOM_KILL", "oom_score_adj": 1000 }
 { "type": "OOM_NO_KILL", "oom_score_adj": -1000 }
+
+########################
+### TODO marker type ###
+########################
+
+# Marker for rules that still need proper tuning (used by tumblerd in gnome.rules)
+{"type":"TODO"}
