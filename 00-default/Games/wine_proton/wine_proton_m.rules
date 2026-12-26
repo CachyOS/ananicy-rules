@@ -959,6 +959,9 @@
 # Mindustry https://store.steampowered.com/app/1127400/Mindustry/
 { "name": "Mindustry.exe", "type": "Game" }
 
+# Minecraft Bedrock https://github.com/Wyze3306/BedrockOnLinux
+{ "name": "Minecraft.Windows.exe", "type": "Game" }
+
 # Minecraft Dungeons https://store.steampowered.com/app/1672970/Minecraft_Dungeons/
 { "name": "Dungeons.exe", "type": "Game" }
 
@@ -982,6 +985,9 @@
 
 # Mini Motorways https://store.steampowered.com/app/1127500/Mini_Motorways/
 { "name": "Mini Motorways.exe", "type": "Game" }
+
+# Motor Town: Behind The Wheel https://store.steampowered.com/app/1369670/Motor_Town_Behind_The_Wheel/
+{ "name": "MotorTown-Win64-Shipping.exe", "type": "Game" }
 
 # Minimum https://store.steampowered.com/app/214190/Minimum/
 { "name": "MinGame.exe", "type": "Game" }
