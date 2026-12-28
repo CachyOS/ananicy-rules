@@ -1,2 +1,4 @@
 # ffmpeg - https://ffmpeg.org/
 { "name": "ffmpeg", "type": "Heavy_CPU" }
+# ffmpegthumbnailer - https://github.com/dirkvdb/ffmpegthumbnailer
+{ "name": "ffmpegthumbnailer", "type": "BG_CPUIO" }
